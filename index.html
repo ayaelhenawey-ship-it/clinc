@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Glow Derma Clinic</title>
+
+    <!-- favicon -->
+    <link rel="icon" href="./sdb274fdf-359c-4e8c-8af5-fe0c813e58cf.png" type="image/png" />
+
+    <style>
+        /* ---------- Base ---------- */
+        :root {
+            --bg: #f5f0eb;
+            --panel: #efe4d8;
+            --accent-border: #d6c6b8;
+            --text: #3b2f2f;
+            --muted: #555;
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+        }
+
+        /* ---------- Header ---------- */
+        header {
+            padding: 18px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: var(--panel);
+            border-bottom: 2px solid var(--accent-border);
+            gap: 20px;
+        }
+
+        header img {
+            height: 64px;
+            width: auto;
+        }
+
+        nav a {
+            margin-left: 18px;
+            text-decoration: none;
+            color: var(--text);
+            font-weight: 700;
+            font-size: 16px;
+        }
+
+        /* ---------- Hero ---------- */
+        .hero {
+            padding: 90px 20px;
+            background: url('./sBody-Room-1.jpg') no-repeat center center;
+            background-size: cover;
+            color: #2e1f1d;
+            text-align: left;
+        }
+
+        .hero .hero-inner {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin: 0 0 12px 0;
+            background: rgba(255, 255, 255, 0.78);
+            display: inline-block;
+            padding: 10px 18px;
+            border-radius: 10px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            max-width: 760px;
+            background: rgba(255, 255, 255, 0.78);
+            padding: 12px;
+            border-radius: 10px;
+            margin-top: 12px;
+        }
+
+        /* ---------- Sections ---------- */
+        .section {
+            padding: 60px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section h2 {
+            font-size: 30px;
+            margin-bottom: 22px;
+            text-align: left;
+        }
+
+        /* ---------- Services grid & cards ---------- */
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+            gap: 26px;
+        }
+
+        .card {
+            background: #fff;
+            padding: 18px;
+            border-radius: 14px;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+            display: flex;
+            flex-direction: column;
+            align-items: stretch;
+            height: 100%;
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        .card h3 {
+            margin: 14px 0 8px 0;
+            font-size: 20px;
+            color: var(--text);
+        }
+
+        .card p {
+            color: var(--muted);
+            font-size: 15px;
+            margin: 0 0 8px 0;
+            flex-grow: 1;
+        }
+
+        /* ---------- Gallery ---------- */
+        .about-img {
+            width: 100%;
+            height: 300px;
+            margin-top: 10px;
+            border-radius: 15px;
+            object-fit: cover;
+        }
+
+        /* ---------- Footer ---------- */
+        footer {
+            padding: 22px;
+            text-align: center;
+            background: var(--panel);
+            border-top: 2px solid var(--accent-border);
+            margin-top: 30px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <img src="./sdb274fdf-359c-4e8c-8af5-fe0c813e58cf.png" alt="Glow Derma Logo" />
+        <nav>
+            <a href="#services">Services</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-inner">
+            <h1>Glow Derma Clinic</h1>
+            <p>
+                At Glow Derma Clinic, we believe that beauty is more than appearance — it’s confidence, comfort,
+                and the joy of feeling your absolute best.
+                Our clinic combines modern dermatology, advanced laser technology, and personalized skincare
+                to deliver real, visible results with a luxurious experience from start to finish.
+            </p>
+        </div>
+    </section>
+
+    <!-- ---------- Services ---------- -->
+    <section id="services" class="section">
+        <h2>Our Services</h2>
+        <div class="services">
+
+            <div class="card">
+                <img src="./Skin-Rejuvenation.webp" alt="Skin Rejuvenation">
+                <h3>Skin Rejuvenation</h3>
+                <p>
+                    Restore your natural glow with advanced rejuvenation treatments designed to brighten dull skin,
+                    improve texture, soften lines, and deeply hydrate.
+                    Our techniques include medical facials, collagen stimulation, oxygen therapy, and customized
+                    skin programs to revive tired and stressed skin.
+                </p>
+            </div>
+
+            <div class="card">
+                <img src="./s28.webp" alt="Laser Hair Removal">
+                <h3>Laser Hair Removal</h3>
+                <p>
+                    Achieve long-lasting smoothness with our FDA-approved laser devices suitable for all skin types.
+                    The treatment is fast, safe, and highly effective — reducing hair growth while keeping the skin
+                    soft, even, and irritation-free.
+                </p>
+            </div>
+
+            <div class="card">
+                <img src="./shutterstock_2248917159-scaled-e1727717930374.jpg" alt="Dermatology Consultation">
+                <h3>Dermatology Consultation</h3>
+                <p>
+                    Our expert dermatologists provide precise diagnosis and treatment for acne, pigmentation,
+                    eczema, melasma, scarring, and chronic skin conditions.
+                    Every plan is tailored to your skin’s unique needs using scientifically proven methods and
+                    medical-grade products.
+                </p>
+            </div>
+
+            <div class="card">
+                <img src="./sEden-Skin-Clinic-Skin-Scanner-London.jpg" alt="Skin Analysis">
+                <h3>Skin Analysis</h3>
+                <p>
+                    Discover what your skin truly needs through advanced digital skin scanning and AI analysis.
+                    We evaluate hydration, pigmentation, pore depth, sun damage, and aging markers to design
+                    a fully personalized treatment plan that guarantees real improvement.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ---------- Gallery ---------- -->
+    <section id="gallery" class="section">
+        <h2>Clinic Gallery</h2>
+        <div class="about-img">
+            <img src="./Top-10-Skin-Care-Clinics-in-Egypt-1.webp" alt="Clinic Interior"
+                style="width:100%; height:100%; border-radius:15px; object-fit:cover;">
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <h2>About Us</h2>
+
+        <div style="
+        display:flex;
+        align-items:flex-start;
+        gap:25px;
+        flex-wrap:wrap;
+    ">
+
+            <!-- الصورة على اليمين -->
+            <div style="
+            flex:1 1 350px;
+            max-width:450px;
+            border-radius:15px;
+            overflow:hidden;
+        ">
+                <img src="./Skin-Clinic-Streatham.jpg" alt="About Glow Derma Clinic"
+                    style="width:100%; height:100%; object-fit:cover;">
+            </div>
+
+            <!-- النص على الشمال -->
+            <div style="flex:1 1 400px; font-size:16px; color:#3b2f2f;">
+                <p>
+                    Glow Derma Clinic is dedicated to providing advanced dermatology and aesthetic care
+                    using the latest medical technologies. Our clinic blends scientific expertise with
+                    a luxurious experience to ensure that every client receives the highest quality results.
+                </p>
+
+                <p>
+                    Our team of certified dermatologists and skincare specialists work closely with each
+                    client to customize treatments that suit their unique skin needs — including rejuvenation,
+                    anti-aging, acne solutions, pigmentation correction, and laser procedures.
+                </p>
+
+                <p>
+                    At Glow Derma, we believe in natural beauty, long-lasting results, and personalized care.
+                    Every visit is designed to make you feel comfortable, confident, and fully supported in your
+                    skincare journey.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+
+
+    <!-- ---------- Contact ---------- -->
+    <section id="contact" class="section">
+        <h2>Contact Us</h2>
+
+        <div style="
+        display:flex;
+        flex-wrap:wrap;
+        gap:30px;
+        margin-top:20px;
+        align-items:flex-start;
+    ">
+
+            <!-- Contact info -->
+            <div style="flex:1 1 300px; font-size:16px; color:#3b2f2f; line-height:1.7;">
+                <p style="margin-bottom:12px;">
+                    <strong>Email:</strong> <a href="mailto:contact@glowderma.com"
+                        style="color:#3b2f2f; text-decoration:underline;">contact@glowderma.com</a>
+                </p>
+                <p>
+                    <strong>Phone:</strong> <a href="tel:+201112223333"
+                        style="color:#3b2f2f; text-decoration:underline;">+20 111 222 3333</a>
+                </p>
+            </div>
+
+            <!-- Optional contact form -->
+            <div style="flex:1 1 300px;">
+                <form style="display:flex; flex-direction:column; gap:12px;">
+                    <input type="text" placeholder="Your Name"
+                        style="padding:10px; border-radius:8px; border:1px solid #d6c6b8; font-size:14px;">
+                    <input type="email" placeholder="Your Email"
+                        style="padding:10px; border-radius:8px; border:1px solid #d6c6b8; font-size:14px;">
+                    <textarea placeholder="Your Message" rows="4"
+                        style="padding:10px; border-radius:8px; border:1px solid #d6c6b8; font-size:14px;"></textarea>
+                    <button type="submit" style="
+                    padding:12px;
+                    background:#b89a7f;
+                    color:white;
+                    border:none;
+                    border-radius:8px;
+                    font-size:16px;
+                    cursor:pointer;
+                    transition:background 0.3s;
+                " onmouseover="this.style.background='#a28269'" onmouseout="this.style.background='#b89a7f'">
+                        Send Message
+                    </button>
+                </form>
+            </div>
+
+        </div>
+    </section>
+    <footer>
+        &copy; 2024 Glow Derma Clinic. All rights reserved.
+    </footer>
+</body>
+
+</html>
